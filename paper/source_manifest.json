@@ -1,0 +1,146 @@
+{
+  "release": "TU selected core",
+  "archive_sha256": "dad2bfd00cfc569e964c5df55986e461a3845511a8b63021732155366a830558",
+  "files": [
+    {
+      "source": "ats/search/domain.py",
+      "released": "TU/search/domain.py",
+      "source_sha256": "8ce221047dba8221d02896ce6f97d29f0910619fbbc87629a7ad23a0b65c6858",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/database.py",
+      "released": "TU/search/database.py",
+      "source_sha256": "63157e31391f5540ea43c8cfcf0e36de7cac2c8c0992daa65c6f1c9e4db02147",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/cascade.py",
+      "released": "TU/search/cascade.py",
+      "source_sha256": "c518e6bd653a7953f88380d23e8ebc32076238c7e6791add2d8cc9c23439ada7",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/operators.py",
+      "released": "TU/search/operators.py",
+      "source_sha256": "b790be04560a86d825343cc61b1a7177a52af9f155907725cd03e4ea33089f66",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/novelty.py",
+      "released": "TU/search/novelty.py",
+      "source_sha256": "a8cf5b99a664d24536be70c3a26dec64cc4602cef164f0d90b7d224802f25ddf",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/loop.py",
+      "released": "TU/search/loop.py",
+      "source_sha256": "9d127edd4040d30fe44d4e1a37b4b107ae99276995f5b3a3cbe8dcebb9585421",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/router.py",
+      "released": "TU/search/router.py",
+      "source_sha256": "15b4fb2038cdab9a8552ac86723ad1c1806c04da91a90a02bc2299d9eddb0547",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/adapters/ngsim.py",
+      "released": "TU/search/adapters/ngsim.py",
+      "source_sha256": "f70ab159f7cc7883d82716d2341e0978b394223cc912a073951d5a72af6f4a68",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/adapters/ngsim_nn.py",
+      "released": "TU/search/adapters/ngsim_nn.py",
+      "source_sha256": "6d2e66a31d148881a2a8227973d93a0953eaf17e7431ba4b75225a1bfae9ec9b",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/adapters/onsite_vru_nn.py",
+      "released": "TU/search/adapters/onsite_vru_nn.py",
+      "source_sha256": "8ab41f180448308209e74b082868f13b4dd9660f65a8805352483e1165bb5a0e",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/adapters/signal.py",
+      "released": "TU/search/adapters/signal.py",
+      "source_sha256": "0bad701383830ce8e34c52ba957beca8ae0089949274bb1c87b826b944af145e",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/search/adapters/network.py",
+      "released": "TU/search/adapters/network.py",
+      "source_sha256": "9afebe8b6fdd98f1662f0ee2c2a6d4dc16a05158be52aa4b57b462fc2694e301",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/science/symbolic.py",
+      "released": "TU/science/symbolic.py",
+      "source_sha256": "58a09e9cd550016b6e014971fb41a0f1aa2f1077c31aa8e2fd303cfa70fed1bf",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    },
+    {
+      "source": "ats/science/tree.py",
+      "released": "TU/science/tree.py",
+      "source_sha256": "13851614b9204d81489836680ff188226b42c1374916b0b16987a3d2f0fced97",
+      "changes": [
+        "TU namespace and branding",
+        "release header"
+      ],
+      "role": "selected original source; integration dependencies may be omitted"
+    }
+  ]
+}

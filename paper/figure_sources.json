@@ -1,0 +1,50 @@
+[
+  {
+    "file": "docs/assets/tu-overview.png",
+    "manuscript_page": 2,
+    "figure": 1,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-framework.png",
+    "manuscript_page": 6,
+    "figure": 2,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-search.png",
+    "manuscript_page": 7,
+    "figure": 3,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-evaluation.png",
+    "manuscript_page": 8,
+    "figure": 4,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-prediction.png",
+    "manuscript_page": 16,
+    "figure": 8,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-trajectories.png",
+    "manuscript_page": 19,
+    "figure": 9,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-signal.png",
+    "manuscript_page": 21,
+    "figure": 11,
+    "processing": "rendered figure region; no data or labels changed"
+  },
+  {
+    "file": "docs/assets/tu-wulinmen.png",
+    "manuscript_page": 24,
+    "figure": 13,
+    "processing": "rendered figure region; no data or labels changed"
+  }
+]
