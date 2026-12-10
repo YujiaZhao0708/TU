@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the TU manuscript when discussing the research framework; see NOTICE.md for inherited software attribution."
+title: "TU: Autonomous Search and Experimental Validation in Transportation Research"
+type: software
+version: 0.1.0
+date-released: "2026-12-10"
+url: "https://YujiaZhao0708.github.io/TU/"
+repository-code: "https://github.com/YujiaZhao0708/TU"
+authors:
+  - family-names: Zhao
+    given-names: Yujia
+  - family-names: Wang
+    given-names: Jie
+  - family-names: Liu
+    given-names: Jiaqi
+  - family-names: Shi
+    given-names: Haotian
+  - family-names: Sun
+    given-names: Jie
+  - family-names: Ni
+    given-names: Ying
+  - family-names: Sun
+    given-names: Jian
+abstract: "Selected core source accompanying the TU research framework. This release is not a complete executable reproduction package."
+keywords:
+  - transportation research
+  - autonomous search
+  - experimental validation
+  - traffic modeling
