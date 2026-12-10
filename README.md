@@ -30,8 +30,10 @@ TU connects symbolic models, neural predictors, and executable control programs 
 |---|---|---|
 | Car-following model discovery | [Symbolic adapter](TU/search/adapters/ngsim.py), [symbolic search](TU/science/symbolic.py) | TU-ARS: **7.04 m** mean spacing RMSE across four NGSIM configurations (Table 3) |
 | Trajectory predictor development | [NGSIM adapter](TU/search/adapters/ngsim_nn.py), [OnSiteVRU adapter](TU/search/adapters/onsite_vru_nn.py) | TU-NGSIM: **2.45 m** five-second RMSE (Table 4); TU-VRU: **0.805** w-mAP (§4.3.2; Table 5 rounds to 0.81) |
-| Traffic signal program discovery | [Signal adapter](TU/search/adapters/signal.py) | **69.3%** lower mean waiting time in the demand-reversal experiment; **3.6% higher** overall mean delay in the separate held-out comparison (§4.4) |
-| Network incident management | [Network adapter](TU/search/adapters/network.py) | TU-Incident: **41.0%** lower mean delay vs. original timing in the extended network comparison (Table 7). Wulinmen A7: **25.48%** lower validation delay vs. A0; numerical retiming A5 performs better (Table 8) |
+| Traffic signal program discovery | [Signal adapter](TU/search/adapters/signal.py) | **3.7% lower** overall mean delay across 12 held-out configurations; **69.3% lower** mean waiting time in the separate demand-reversal experiment (§4.4) |
+| Network incident management | [Network adapter](TU/search/adapters/network.py) | TU-Incident: **41.0%** lower mean delay vs. original timing in the extended network comparison (Table 7). Wulinmen A7: **25.48%** lower validation delay vs. A0 and **42.49%** recovery of incident-induced delay loss (Table 8) |
+
+Updated to the supplied manuscript revision (25), 10 December 2026; see the [synchronization notes](paper/MANUSCRIPT_SYNC.md). Signal-control percentages follow the manuscript, while plotted delay values are rounded.
 
 These settings, metrics, and baselines are distinct. Read the [results notes](paper/RESULTS.md) before comparing them.
 
