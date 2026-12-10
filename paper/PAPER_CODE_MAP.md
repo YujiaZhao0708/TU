@@ -1,6 +1,6 @@
 # TU paper–code map
 
-Source: the supplied 28-page manuscript, *TransUniverse: A Unified Framework for Autonomous Search and Experimental Validation in Transportation Research*. Section, equation, figure and table numbers refer to that manuscript version.
+Source: revision (25) of the supplied 28-page manuscript, *TransUniverse: A Unified Framework for Autonomous Search and Experimental Validation in Transportation Research*. Section, equation, figure and table numbers refer to that manuscript version, synchronized on 10 December 2026. See [synchronization notes](MANUSCRIPT_SYNC.md) for the source fingerprint and updated result coverage.
 
 ## Shared mechanism
 
@@ -27,9 +27,9 @@ Code field names follow the supplied implementation, rather than pretending that
 | §4.2.3, Eqs. (13)–(14) | [`tu_ars.py`](../TU/models/tu_ars.py) | Explicit equation transcription of TU-ARS | Fitted absolute gains and final replay pipeline |
 | §4.3.1, Fig. 8, Table 4 | [`ngsim_nn.py`](../TU/search/adapters/ngsim_nn.py) | Neural candidate interface, architectural neighborhoods and evaluation stages | Final TU-NGSIM weights, complete training inputs and final experimental artifact |
 | §4.3.2–4.3.3, Figs. 9–10, Table 5 | [`onsite_vru_nn.py`](../TU/search/adapters/onsite_vru_nn.py) | OnSiteVRU candidate and neural evaluation interface | Dataset, worker/domain execution stack and final TU-VRU checkpoint |
-| §4.4, Fig. 11 | [`signal.py`](../TU/search/adapters/signal.py) | Executable controller search adapter | Complete simulator, discovered 45-line controller artifact, held-out experiment bundle |
+| §4.4, Fig. 11 | [`signal.py`](../TU/search/adapters/signal.py) | Executable controller search adapter; updated Fig. 11 and held-out results are documented separately | Complete simulator, discovered 45-line controller artifact, held-out experiment bundle |
 | §4.5.1–4.5.2, Fig. 12, Tables 6–7 | [`network.py`](../TU/search/adapters/network.py) | Network strategy search adapter | Frozen TU-Topology/TU-Incident execution artifacts and extended comparison package |
 | §4.5.1, Eq. (18) | [`tu_topology.py`](../TU/models/tu_topology.py) | Explicit distance–degree green-allocation equation transcription | Complete timing policy, phase feasibility checks and simulator execution |
-| §4.5.3, Fig. 13, Table 8 | [`RESULTS.md`](RESULTS.md) and attributed figure excerpt | Experimental description and reported result summary | TESS NG/Wulinmen adapter and calibrated scenario assets are not included |
+| §4.5.3, Fig. 13, Table 8 | [`RESULTS.md`](RESULTS.md) and attributed figure excerpt | Validation delay and incident-loss recovery summary | TESS NG/Wulinmen adapter and calibrated scenario assets are not included |
 
 The public file set was selected from a supplied development archive. This map establishes conceptual and source-level correspondence, not identity with a frozen experiment commit. See [release scope](../RELEASE_SCOPE.md) and [source manifest](source_manifest.json).
