@@ -8,7 +8,7 @@
 
 TU is the project name used in this repository for the framework presented in *TransUniverse: A Unified Framework for Autonomous Search and Experimental Validation in Transportation Research*.
 
-**Yujia Zhao, Jie Wang, Jiaqi Liu, Haotian Shi, Jie Sun, Ying Ni, Jian Sun**  
+**[Yujia Zhao](https://yujiazhao0708.github.io/), Jie Wang, Jiaqi Liu, Haotian Shi, Jie Sun, Ying Ni, Jian Sun**  
 Tongji University · University of North Carolina at Chapel Hill
 
 TU connects symbolic models, neural predictors, and executable control programs through a common domain interface. A shared search kernel constructs and screens candidates, maintains a diverse archive, and uses structured experimental evidence to guide refinement. Domain adapters define calibration, training, or simulation. Selected artifacts are assessed under separate validation protocols where available.

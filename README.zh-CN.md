@@ -2,7 +2,7 @@
 
 **面向交通研究的自主搜索与实验验证统一框架。**
 
-[项目主页](https://YujiaZhao0708.github.io/TU/) · [论文章节与代码对应表](paper/PAPER_CODE_MAP.md) · [结果说明](paper/RESULTS.md) · [English](README.md)
+[项目主页](https://YujiaZhao0708.github.io/TU/) · [论文章节与代码对应表](paper/PAPER_CODE_MAP.md) · [结果说明](paper/RESULTS.md) · [Yujia Zhao 个人主页](https://yujiazhao0708.github.io/) · [English](README.md)
 
 TU 将符号模型、神经预测器与可执行控制程序接入同一搜索接口，由共享内核完成候选构建、冗余筛查、渐进评估、多样性归档及证据反馈。研究任务包括跟驰模型发现、轨迹预测模型开发、交通信号程序发现和路网事件管理。
 
